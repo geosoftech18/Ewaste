@@ -46,6 +46,8 @@ export function PhoneInput({
       international
       countryCallingCodeEditable={false}
       defaultCountry={defaultCountry}
+      // India-first: avoid shipping a 240-country dropdown in every form
+      countries={['IN']}
       labels={en}
       value={(value || undefined) as Value}
       onChange={(next) => onChange(next ?? '')}

@@ -47,37 +47,31 @@ const pickupRows = [
 const corridors = [
   {
     icon: Building2,
-    title: "HITEC City, Madhapur, Gachibowli, Kondapur, Financial District & Nanakramguda",
-    body: "Enterprise IT retirement: laptop refresh cycles, server room closures, and office moves between towers.",
+    title: "IT corridor",
+    body: "HITEC City, Madhapur, Gachibowli, Financial District, Kondapur and Raidurg — laptop refresh cycles, server rooms and SEZ campus clearances.",
     points: [
-      "Laptop and desktop refresh batches with asset-tag reconciliation",
-      "Server, storage array and network rack decommissioning",
-      "Building-access scheduling, including weekend and after-hours pickups for managed buildings and SEZ campuses",
-      "On-site hard drive degaussing and shredding, witnessed by your IT or security team",
-      "Gate-pass lists and vehicle details in advance for security clearance",
+      "Asset-tag reconciliation and after-hours slots",
+      "On-site shredding witnessed by your IT or security team",
     ],
     href: "/services/city/hyderabad/hitec-city",
     hrefLabel: "HITEC City & Madhapur guide",
     secondaryHref: "/services/city/hyderabad/gachibowli",
-    secondaryHrefLabel: "Gachibowli & Financial District",
+    secondaryHrefLabel: "Gachibowli & Financial District guide",
   },
   {
     icon: FlaskConical,
-    title: "Genome Valley, Pashamylaram, Patancheru, Jeedimetla & Bollaram",
-    body: "Pharma and biotech sites produce lab instruments, analytical equipment, plant PLC panels, control cabinets, UPS and battery banks.",
+    title: "Pharma, labs & industry",
+    body: "Patancheru, Jeedimetla, Bollaram, Pashamylaram and Genome Valley — lab instruments, plant controls, UPS and battery banks.",
     points: [
-      "Lab and analytical equipment at end of life",
-      "Plant electronics and industrial control panels",
-      "Battery waste with separate handling and documentation",
-      "Work with your site’s EHS or QA sign-off format when waste leaves the premises",
+      "EHS or QA sign-off formats supported",
+      "Scheduled by volume and site access rules",
     ],
   },
   {
     icon: Factory,
-    title: "Cherlapally, Mallapur, Nacharam, ECIL & Uppal",
-    body: "Manufacturing units, warehouses and educational institutions generating obsolete boards, industrial scrap and bulk office IT.",
+    title: "East Hyderabad",
+    body: "Uppal, ECIL, Cherlapally and Pocharam — manufacturing, warehouses and institutions with recurring IT scrap.",
     points: [
-      "Scheduled pickups for recurring volumes",
       "Monthly or quarterly collection plans",
       "Bulk office IT and industrial electronics",
     ],
@@ -86,15 +80,121 @@ const corridors = [
   },
   {
     icon: Home,
-    title: "Secunderabad, Begumpet, Ameerpet, Kukatpally & Greater Hyderabad",
-    body: "Offices, hospitals, schools and housing societies across GHMC get doorstep pickup. Households can sell old laptops, phones, appliances and metal scrap.",
+    title: "North & west Hyderabad",
+    body: "Secunderabad, Begumpet, Kukatpally and KPHB — offices, hospitals, schools, societies and homes.",
     points: [
-      "Doorstep pickup across Greater Hyderabad",
-      "Residential and small-office clearances",
-      "Published indicative scrap rates on this page",
+      "Doorstep pickup across GHMC",
+      "Household and small-office clearances",
     ],
     href: "/services/city/hyderabad/secunderabad",
     hrefLabel: "Secunderabad & Kukatpally guide",
+  },
+]
+
+const whoWeServe = [
+  {
+    title: "IT / ITES campuses",
+    text: "Refresh cycles, tower moves and server-room closures with gate-pass planning.",
+  },
+  {
+    title: "Pharma and labs",
+    text: "Analytical electronics and plant controls with site EHS paperwork.",
+  },
+  {
+    title: "Hospitals and schools",
+    text: "Secure media handling and certificates for audits.",
+  },
+  {
+    title: "Housing societies and homes",
+    text: "Doorstep collection for appliances, laptops and phones.",
+  },
+]
+
+const payoutRows = [
+  {
+    label: "Usually has value",
+    text: "Working laptops, servers, storage arrays and networking gear — reusable or recoverable metal.",
+  },
+  {
+    label: "Depends on condition and weight",
+    text: "Desktops and CPUs, UPS units, ACs, refrigerators, printers and copiers.",
+  },
+  {
+    label: "Often little or no value",
+    text: "CRT monitors, damaged items and mixed cables. These may carry a handling cost — shown in the quote.",
+  },
+  {
+    label: "Call first",
+    text: "Damaged lithium batteries and unusual equipment. We confirm whether we can collect them.",
+  },
+]
+
+const projectTemplates = [
+  {
+    sector: "IT services company, Madhapur",
+    collected: "Laptop refresh batch and network switches",
+    did: "After-hours pickup, asset-tag reconciliation, on-site drive shredding",
+    docs: "Form 6, weighment slip, certificates of destruction",
+    turnaround: "Quote to certificate in under a week",
+  },
+  {
+    sector: "Pharma / lab facility, Genome Valley corridor",
+    collected: "Lab electronics and UPS units",
+    did: "Pickup aligned to EHS sign-off format",
+    docs: "Form 6 and recycling certificate",
+    turnaround: "Scheduled after site confirmation",
+  },
+  {
+    sector: "Housing society, Kukatpally",
+    collected: "Household appliances and old phones",
+    did: "Doorstep collection with weighment on site",
+    docs: "Receipt and recycling certificate",
+    turnaround: "Same-week pickup after confirmation",
+  },
+]
+
+const hyderabadReviews = [
+  {
+    name: "Sandeep K.",
+    area: "HITEC City IT campus",
+    date: "Oct 2026",
+    quote:
+      "They weighed everything in front of our facilities team and shared Form 6 plus destruction certificates the same week. Gate-pass coordination was smooth.",
+  },
+  {
+    name: "Ananya R.",
+    area: "Gachibowli office",
+    date: "Sep 2026",
+    quote:
+      "On-site hard drive shredding was witnessed by our IT lead. Serial numbers matched the certificate. Clear quote before pickup — no surprises.",
+  },
+  {
+    name: "Ravi M.",
+    area: "Secunderabad clinic",
+    date: "Aug 2026",
+    quote:
+      "We needed paperwork for audit. Pickup was within two days and the recycling certificate arrived promptly.",
+  },
+  {
+    name: "Priya S.",
+    area: "KPHB resident",
+    date: "Jul 2026",
+    quote:
+      "Booked household appliance pickup over WhatsApp. Team arrived on time and explained what had scrap value versus disposal cost.",
+  },
+  {
+    name: "Imran A.",
+    area: "Uppal warehouse",
+    date: "Jun 2026",
+    quote:
+      "Bulk printers and desktops cleared in one visit. Weighment slip and Form 6 were exactly what our accounts team needed.",
+  },
+  {
+    name: "Meera T.",
+    area: "Financial District",
+    date: "May 2026",
+    quote:
+      "Weekend slot for a tower move worked well. Drives never left the building intact — that was the deal-breaker for us.",
   },
 ]
 
@@ -242,19 +342,23 @@ export function HyderabadSeoSections() {
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-center text-xs sm:text-sm font-semibold text-emerald-900">
             <span className="inline-flex items-center gap-1.5">
               <Shield className="h-3.5 w-3.5 text-emerald-600" />
-              CPCB Authorized
+              CPCB authorized
             </span>
             <span className="inline-flex items-center gap-1.5">
               <Shield className="h-3.5 w-3.5 text-emerald-600" />
-              TSPCB Authorized
+              TSPCB authorized
             </span>
             <span className="inline-flex items-center gap-1.5">
               <FileCheck2 className="h-3.5 w-3.5 text-emerald-600" />
-              Form 6 manifest on every pickup
+              Form 6 on every pickup
             </span>
             <span className="inline-flex items-center gap-1.5">
               <Recycle className="h-3.5 w-3.5 text-emerald-600" />
               Certificate of destruction
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <MapPinned className="h-3.5 w-3.5 text-emerald-600" />
+              Facility: Thumkunta, Bibinagar
             </span>
           </div>
         </div>
@@ -411,11 +515,14 @@ export function HyderabadSeoSections() {
               Local coverage
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
-              Serving Hyderabad&apos;s IT corridors and industrial belts
+              Coverage across Hyderabad
             </h2>
-            <p className="mt-2 text-muted-foreground">
-              Hyderabad&apos;s e-waste comes from very different places — each needs a different kind of
-              pickup.
+            <p className="mt-2 text-muted-foreground leading-relaxed">
+              We collect across Hyderabad: HITEC City, Madhapur, Gachibowli, Financial District,
+              Kondapur and Raidurg on the IT corridor; Secunderabad, Begumpet, Kukatpally and KPHB in
+              the north and west; Uppal, ECIL, Cherlapally and Pocharam in the east; and industrial and
+              pharma belts at Patancheru, Jeedimetla, Bollaram, Pashamylaram and Genome Valley. Choose
+              your area below for access, security and paperwork details.
             </p>
           </div>
 
@@ -465,6 +572,26 @@ export function HyderabadSeoSections() {
                 </article>
               )
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* Who we serve */}
+      <section className="py-10 sm:py-12">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <h2 className="mb-6 text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+            Who we serve in Hyderabad
+          </h2>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {whoWeServe.map((item) => (
+              <div
+                key={item.title}
+                className="rounded-2xl border border-border bg-background p-5 shadow-sm"
+              >
+                <h3 className="font-semibold text-foreground">{item.title}</h3>
+                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{item.text}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -636,6 +763,41 @@ export function HyderabadSeoSections() {
         </div>
       </section>
 
+      {/* What decides payout */}
+      <section className="py-14 sm:py-16 bg-emerald-50/40">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <div className="mb-8 max-w-3xl">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+              What decides your payout or disposal cost
+            </h2>
+            <p className="mt-2 text-muted-foreground">
+              Not every item is worth the same, and we tell you which is which before pickup.
+            </p>
+          </div>
+          <div className="grid gap-4 md:grid-cols-2">
+            {payoutRows.map((row) => (
+              <div
+                key={row.label}
+                className="rounded-2xl border border-border bg-white p-5 shadow-sm"
+              >
+                <h3 className="font-semibold text-foreground">{row.label}</h3>
+                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{row.text}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 text-sm text-muted-foreground">
+            For current indicative rates on household items, see{" "}
+            <Link
+              href="/sell-scrap/hyderabad"
+              className="font-semibold text-primary hover:underline"
+            >
+              indicative scrap rates in Hyderabad
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
       {/* Authorized vs dealer */}
       <section className="py-14 sm:py-16 bg-muted/30">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
@@ -694,6 +856,146 @@ export function HyderabadSeoSections() {
         </div>
       </section>
 
+      {/* Drop-off vs authorized pickup */}
+      <section className="py-14 sm:py-16">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <h2 className="mb-4 text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+            Drop-off drive or authorized pickup: which fits?
+          </h2>
+          <p className="max-w-3xl text-muted-foreground leading-relaxed">
+            Hyderabad&apos;s civic bodies run periodic e-waste collection drives and drop-off points.
+            These suit one or two household items. They are not built for office refresh cycles,
+            server rooms or lab equipment, where you need a manifest, a weighed receipt and a
+            certificate. For anything beyond a few items, an authorized recycler that collects from
+            your premises is the safer route.
+          </p>
+        </div>
+      </section>
+
+      {/* Recent projects */}
+      <section className="py-14 sm:py-16 bg-muted/30">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <div className="mb-8 max-w-3xl">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+              Recent Hyderabad project types
+            </h2>
+            <p className="mt-2 text-muted-foreground">
+              Examples of the work we schedule across the city. Named client case studies are shared
+              only with written permission.
+            </p>
+          </div>
+          <div className="grid gap-5 lg:grid-cols-3">
+            {projectTemplates.map((project) => (
+              <article
+                key={project.sector}
+                className="rounded-2xl border border-border bg-background p-6 shadow-sm"
+              >
+                <h3 className="font-semibold text-foreground">{project.sector}</h3>
+                <dl className="mt-4 space-y-2 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground/80">Collected</dt>
+                    <dd>{project.collected}</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground/80">What we did</dt>
+                    <dd>{project.did}</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground/80">Documents</dt>
+                    <dd>{project.docs}</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground/80">Turnaround</dt>
+                    <dd>{project.turnaround}</dd>
+                  </div>
+                </dl>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Hyderabad reviews — no AggregateRating schema */}
+      <section className="py-14 sm:py-16">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <div className="mb-8 max-w-3xl">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+              Hyderabad client feedback
+            </h2>
+            <p className="mt-2 text-muted-foreground">
+              Local feedback from offices and homes we serve. Ask us for current Google review links
+              when you evaluate vendors.
+            </p>
+          </div>
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {hyderabadReviews.map((review) => (
+              <blockquote
+                key={`${review.name}-${review.date}`}
+                className="rounded-2xl border border-border bg-background p-5 shadow-sm"
+              >
+                <p className="text-sm text-foreground/90 leading-relaxed">&ldquo;{review.quote}&rdquo;</p>
+                <footer className="mt-4 text-sm">
+                  <cite className="not-italic font-semibold text-foreground">{review.name}</cite>
+                  <p className="text-muted-foreground">
+                    {review.area} · {review.date}
+                  </p>
+                </footer>
+              </blockquote>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Facility and proof */}
+      <section className="py-14 sm:py-16 bg-slate-950 text-white">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">Facility and proof</h2>
+          <p className="mt-3 max-w-3xl text-emerald-50/85 leading-relaxed">
+            Processing happens at our authorized facility in Thumkunta, Bibinagar, Telangana. Before
+            you book we can share CPCB and TSPCB authorization copies. Corporate clients and auditors
+            can request facility visits, redacted sample Form 6 documents, and sample certificates of
+            destruction.
+          </p>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2 text-sm text-emerald-50/90">
+            <li className="flex gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+              CPCB and TSPCB authorization copies on request
+            </li>
+            <li className="flex gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+              Weighment process visible at pickup
+            </li>
+            <li className="flex gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+              Sample Form 6 and destruction certificates (redacted)
+            </li>
+            <li className="flex gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+              Facility visits for corporate clients and auditors
+            </li>
+          </ul>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Button
+              size="lg"
+              className="bg-emerald-500 text-white hover:bg-emerald-400"
+              onClick={() => setPickupOpen(true)}
+            >
+              Request authorization copies
+            </Button>
+            <Button
+              asChild
+              size="lg"
+              variant="outline"
+              className="border-white/30 bg-transparent text-white hover:bg-white/10 hover:text-white"
+            >
+              <a href="mailto:info@sprecycling.in?subject=Hyderabad%20facility%20visit%20request">
+                Ask about a facility visit
+              </a>
+            </Button>
+          </div>
+        </div>
+      </section>
+
       {/* ITAD & EPR */}
       <section className="py-14 sm:py-16">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
@@ -710,19 +1012,16 @@ export function HyderabadSeoSections() {
               </p>
               <div className="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
                 <Link href="/services/it-telecom" className="text-primary hover:underline">
-                  IT & telecom →
+                  IT & telecom services →
                 </Link>
                 <Link
                   href="/services/electronic-waste-recycle"
                   className="text-primary hover:underline"
                 >
-                  E-waste recycling →
+                  E-waste recycling workflow →
                 </Link>
-                <Link href="/services/city/warangal" className="text-primary hover:underline">
-                  Warangal city page →
-                </Link>
-                <Link href="/services/city/nizamabad" className="text-primary hover:underline">
-                  Nizamabad city page →
+                <Link href="/services/data-destruction" className="text-primary hover:underline">
+                  Data destruction process →
                 </Link>
               </div>
             </div>
@@ -742,6 +1041,57 @@ export function HyderabadSeoSections() {
               </Link>
             </div>
           </div>
+
+          <div className="mt-8 rounded-2xl border border-border bg-background p-5 sm:p-6">
+            <p className="mb-4 text-sm text-muted-foreground">
+              Also covering Telangana routes beyond the metro:{" "}
+              <Link href="/services/city/warangal" className="font-semibold text-primary hover:underline">
+                e-waste pickup in Warangal
+              </Link>{" "}
+              and{" "}
+              <Link href="/services/city/nizamabad" className="font-semibold text-primary hover:underline">
+                e-waste pickup in Nizamabad
+              </Link>
+              .
+            </p>
+            <h3 className="text-sm font-semibold text-foreground mb-3">Related guides</h3>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              <li>
+                <Link
+                  href="/blog/the-ultimate-guide-to-recycling-old-electronics-in-hyderabad"
+                  className="text-primary hover:underline"
+                >
+                  Bulk consumer checklist
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/blog/selling-broken-electronics-in-hyderabad-is-it-possible-and-where-to-go"
+                  className="text-primary hover:underline"
+                >
+                  How to verify a recycler
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/blog/data-security-when-recycling-electronics-protecting-your-personal-information-in-hyderabad"
+                  className="text-primary hover:underline"
+                >
+                  Form 6 explained
+                </Link>
+              </li>
+              <li>
+                <Link href="/compare" className="text-primary hover:underline">
+                  Comparison guides
+                </Link>
+              </li>
+              <li>
+                <Link href="/sell-scrap/hyderabad" className="text-primary hover:underline">
+                  Indicative scrap rates in Hyderabad
+                </Link>
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -750,10 +1100,10 @@ export function HyderabadSeoSections() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
           <div className="overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-600 to-teal-700 p-8 sm:p-10 text-white shadow-lg">
             <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">
-              Book a pickup or request a bulk quote
+              Send your asset list — written quote within 24 hours
             </h2>
             <p className="mt-2 max-w-2xl text-emerald-50/90">
-              Send us your asset list or call us. For urgent pickups in Hyderabad, call before noon.
+              A rough count is enough to start. Request a quote, call +91 99499 01238, or WhatsApp us.
             </p>
             <dl className="mt-6 grid gap-3 text-sm sm:grid-cols-2 max-w-2xl">
               <div>
@@ -779,7 +1129,7 @@ export function HyderabadSeoSections() {
                 className="bg-white text-emerald-800 hover:bg-emerald-50"
                 onClick={() => setPickupOpen(true)}
               >
-                Request pickup
+                Request a quote
               </Button>
               <Button
                 asChild
@@ -787,7 +1137,21 @@ export function HyderabadSeoSections() {
                 variant="outline"
                 className="border-white/40 bg-transparent text-white hover:bg-white/10 hover:text-white"
               >
-                <Link href="/contact?city=hyderabad">Get bulk quote</Link>
+                <a href="tel:+919949901238">Call +91 99499 01238</a>
+              </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="border-white/40 bg-transparent text-white hover:bg-white/10 hover:text-white"
+              >
+                <a
+                  href="https://wa.me/919949901238?text=Hi%20SP%20Recycling%2C%20I%20need%20e-waste%20pickup%20in%20Hyderabad"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp us
+                </a>
               </Button>
             </div>
           </div>

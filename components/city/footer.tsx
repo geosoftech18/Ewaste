@@ -21,7 +21,7 @@ export function Footer() {
               </div>
             </div>
             <p className="text-sm opacity-75">
-              LEED Platinum certified e-waste recycling facility in Hyderabad, India.
+              CPCB and TSPCB authorized e-waste recycling facility in Thumkunta, Bibinagar, Telangana.
             </p>
           </div>
 

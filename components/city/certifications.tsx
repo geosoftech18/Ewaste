@@ -13,14 +13,14 @@ export function Certifications() {
     },
     {
       icon: Shield,
-      title: "LEED Platinum",
-      description: "Sustainable Building Practices",
+      title: "CPCB Authorized",
+      description: "Central Pollution Control Board e-waste authorization",
       color: "from-emerald-500 to-teal-500",
     },
     {
       icon: Leaf,
-      title: "E-Waste Certified",
-      description: "Authorized E-Waste Recycler",
+      title: "State PCB Authorized",
+      description: "Authorized e-waste recycler under state board rules",
       color: "from-green-500 to-emerald-500",
     },
     {

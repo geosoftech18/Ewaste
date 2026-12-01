@@ -54,27 +54,20 @@ export const cityData: Record<string, CityData> = {
   'hyderabad': {
     slug: 'hyderabad',
     name: 'Hyderabad',
-    title: 'E-Waste Recycling Services in Hyderabad — Sell E-Waste Online with Authorized Recycler',
-    heroTitle: 'E-Waste Recycling Services in Hyderabad — Sell E-Waste Online with Authorized Recycler',
+    title: 'E-Waste Recycling in Hyderabad: Authorized Pickup, Data Destruction and Certificates',
+    heroTitle: 'E-Waste Recycling in Hyderabad: Authorized Pickup, Data Destruction and Certificates',
     description:
-    "Clearing out office tech clutter or home gadgets shouldn't be a headache. Whether you need corporate-grade e-waste recycling in Hyderabad with certified data destruction, or you are simply looking for trusted scrap buyers in Hyderabad to offload bulk hardware, SP Recycling has you covered.",
-  descriptionHtml:
-      "Clearing out office tech clutter or home gadgets shouldn't be a headache. Whether you need corporate-grade <a href='/blog/the-ultimate-guide-to-recycling-old-electronics-in-hyderabad'>e-waste recycling in Hyderabad</a> with certified data destruction, or you are simply looking for trusted <a href='/blog/selling-broken-electronics-in-hyderabad-is-it-possible-and-where-to-go'>scrap buyers in Hyderabad</a> to offload bulk hardware, SP Recycling has you covered.",
+      'SP Recycling collects e-waste from offices, IT campuses, factories, hospitals and homes across Hyderabad. Every pickup is weighed in front of you, moves under a Form 6 manifest, and ends with a recycling certificate you can show an auditor. If your equipment holds data, we can destroy it at your premises before it leaves.',
+    descriptionHtml:
+      "SP Recycling collects e-waste from offices, IT campuses, factories, hospitals and homes across Hyderabad. Every pickup is weighed in front of you, moves under a Form 6 manifest, and ends with a recycling certificate you can show an auditor. If your equipment holds data, we can destroy it at your premises before it leaves. Looking for household scrap prices? See our <a href='/sell-scrap/hyderabad'>indicative scrap rates in Hyderabad</a>.",
     heroSubdescription:
-      'We make it incredibly easy to sell old electronics in Hyderabad for the best value. From legacy servers and outdated office laptops to old home appliances, our team handles the heavy lifting with free doorstep pickup across major tech hubs like HITEC City, Madhapur, and Gachibowli. Turn your old, retired electronic scrap into clean space today—responsibly, safely, and transparently.',
+      'Buttons below get you a quote, a call-back, or a WhatsApp reply for your asset list. Coverage spans HITEC City, Madhapur, Gachibowli, Secunderabad, Uppal and industrial belts across GHMC.',
     bridgeParagraph:
-      'SP Recycling clears the clutter. If you want the highest payout for old tech in Hyderabad or need a verified office cleanup, we manage the entire process starting at your front door.',
-    metaTitle: 'E-Waste Recycling Services in Hyderabad — Sell E-Waste Online with Authorized Recycler',
+      'Send your asset list and get a written quote within 24 hours. A rough count is enough to start — then we schedule doorstep pickup with Form 6 paperwork and certificates.',
+    metaTitle: 'E-Waste Recycling in Hyderabad | Authorized Doorstep Pickup',
     metaDescription:
-      'Certified e-waste recycling & premium scrap buyers in Hyderabad. Sell old electronics, laptops, and corporate IT assets with free doorstep pickup and secure data wiping',
-    keywords: [
-      'e-waste recycling in Hyderabad',
-      'scrap buyers in Hyderabad',
-      'sell old electronics in Hyderabad',
-      'sell e-waste online Hyderabad',
-      'authorized e-waste recycler Hyderabad',
-    ],
-    lastReviewed: '2026-09-24',
+      'CPCB and TSPCB-authorized e-waste recycling in Hyderabad. Pickup from offices and homes, on-site data destruction, Form 6 and certificates. Get a quote.',
+    lastReviewed: '2026-12-01',
     heroImage: '/city/e-waste-recycling-facility-with-circuit-boards-and.jpg',
     population: '10.4M',
     wasteCollection: 450,
@@ -93,12 +86,12 @@ export const cityData: Record<string, CityData> = {
       'Corporate bulk processing'
     ],
     stats: {
-      totalPickups: '2,500+',
-      totalWeight: '450+ tons',
-      satisfactionRate: '98%'
+      totalPickups: 'Doorstep',
+      totalWeight: 'Form 6',
+      satisfactionRate: 'CPCB/TSPCB'
     },
     servicesBlurb:
-      'SP Recycling serves as reliable Hyderabad-based scrap purchasers managing everything from massive industrial IT hardware to small piles of home electronics. We clear out massive quantities for offices, server hubs, and tech campuses throughout the city. Our team provides accurate price assessments based on current metal values and follows a clear, honest sequence for getting rid of junk.',
+      'SP Recycling is a CPCB and TSPCB-authorized e-waste recycler serving Hyderabad offices, IT campuses, pharma and labs, hospitals, schools and homes. Pickups include weighment, Form 6 manifests and recycling certificates.',
     services: {
       title: 'Our Services in Hyderabad',
       items: [
@@ -119,7 +112,7 @@ export const cityData: Record<string, CityData> = {
         },
         {
           name: 'Data Destruction',
-          descriptionHtml: 'Certified secure <a href="https://www.sprecycling.in/blog/data-security-when-recycling-electronics-protecting-your-personal-information-in-hyderabad">data destruction services</a>',
+          descriptionHtml: 'Certified secure <a href="/services/data-destruction">data destruction services</a>',
           description: 'Certified secure data destruction services',
           icon: 'Shield'
         }
@@ -127,70 +120,48 @@ export const cityData: Record<string, CityData> = {
     },
     faqs: [
       {
-        question: 'How can I sell old electronics in Hyderabad responsibly?',
-        answer:
-          'SP Recycling makes responsible resale simple. Every pickup follows a certified e-waste workflow: secure data wiping or destruction on laptops, servers, and storage devices; environmentally compliant processing at our licensed facility; and documentation for corporate or personal records. We offer free doorstep collection across Hyderabad, and higher-value IT assets may qualify for buyback after inspection—so you earn from old gear while keeping e-waste out of landfills.',
-      },
-      {
-        question: 'Do you offer cash for electronic scrap?',
-        answer:
-          'Yes. SP Recycling buys electronic scrap for recycling and pays based on current metal and component values. We purchase old computers, desktops, servers, networking equipment, smartphones, printers, and other gadgets from homes, offices, server hubs, and tech campuses. Our team provides honest on-site assessments, handles certified data destruction before processing, and issues clear paperwork—whether you are clearing a small pile of home electronics or bulk office IT hardware.',
-      },
-      {
-        question: 'Where is the best electronic scrap buyer in Hyderabad?',
-        answer:
-          'SP Recycling is a reliable Hyderabad-based scrap buyer with free doorstep pickup throughout the city—including Madhapur, Gachibowli, HITEC City, Secunderabad, and the wider IT Corridor under GHMC. We manage everything from single devices to massive corporate lots, with same-day or 24–48 hour scheduling, certified data destruction, and a verified ecological workflow. For offices and tech campuses that need fast, compliant clearance with fair pricing, our local team is built for the job.',
-      },
-      {
-        question: 'How quickly can you pick up e-waste in Hyderabad?',
-        answer: 'We offer same-day pickup for urgent requests and typically schedule pickups within 24-48 hours.'
-      },
-      {
-        question: 'Do you provide data destruction certificates?',
-        answer: 'Yes, we provide certified data destruction certificates for all devices containing sensitive information.'
-      },
-      {
-        question: 'What areas in Hyderabad do you cover?',
-        answer: 'All areas under GHMC, including HITEC City, Madhapur, Gachibowli, Kondapur, Secunderabad, Kukatpally, Uppal and Begumpet. For industrial belts such as Patancheru, Jeedimetla, Cherlapally and Pashamylaram, and for Genome Valley, we schedule pickups by volume and location.'
-      },
-      {
-        question: 'Our services cover both commercial and residential scrap needs in Hyderabad.',
-        answer: 'We take it all. SP Recycling stands as a heavyweight commercial waste specialist in the region. We focus on buying up old office desktops, server racks, networking gear, and heavy electronic machinery from businesses, academic institutions, and factories. Every transaction comes with proper legal paperwork and pricing that makes sense for your bottom line.'
-      },
-      {
-        question: 'Which tech hubs and residential sectors in West Hyderabad and the Cyberabad corridor qualify for scheduled corporate and household e-waste collection?',
-        answer: 'Our specialized green logistics network provides comprehensive, on-demand electronic waste collection across the entire western tech corridor and its surrounding commuter neighborhoods. For corporate IT offices, data centers, and enterprise tech parks located within Hitech City, Madhapur, Gachibowli, Kondapur, Jubilee Hills, Banjara Hills, Manikonda, Nallagandla, and Shaikpet, we offer certified asset auditing, bulk infrastructure decommissioning, and safe server room disposal. \n\nTo serve working professionals who need an eco-friendly way to clear out residential gadgets—ranging from old laptops and lithium batteries to dead smartphones—we run frequent doorstep collection routes through high-density residential developments in:\n\n Kukatpally, KPHB Colony, Nizampet, Hydernagar, and Miyapur\nMoosapet, Moti Nagar, Fathenagar, and Balanagar\nYousufguda, Borabanda, Srinagar Colony, Erragadda, and Sanathnagar\nSerilingampalle, Ameerpet, sr nagar, and Balkampet\n\nWhether you are coordinating an industrial electronics pickup at an assembly unit in Patancheru or R.C.Puram, or simply dropping off old home chargers from Tolichowki, Langar Houz, or Mehdipatnam, every single piece of scrap hardware is safely rerouted away from local municipal landfills and sent straight to authorized, pollution-control-board-compliant processing yards.'
-      },
-      {
-        question: 'How can industrial zones, business hubs, and residential communities across East and North Hyderabad (including Secunderabad) safely recycle bulk electronic scrap?',
-        answer: ' Industrial plants, educational institutions, and residential neighborhoods across the eastern and northern suburban areas can easily schedule systematic eco-compliance recycling through our localized pick-up channels. For heavy industrial belts, manufacturing corridors, and warehouse hubs situated in Cherlapally, Mallapur, Moula-Ali, Nacharam, and ECIL, we handle large-scale commercial electronic scrap, obsolete circuit boards, and defunct laboratory hardware. \n\nFor dense commercial centers, prominent educational zones, and long-standing residential suburbs, our routine collection trucks systematically cover:\n\n Uppal, Habsiguda, Ramanthapur, Tarnaka, and Padmarao Nagar\nAlwal, Yapral, Sainikpuri, Safilguda, and As rao nagar\nMalkajgiri, Neredmet, Marredpally, Begumpet, and Secunderabad\n\nLocal businesses and retail setups operating near busy commercial sectors like Panjagutta, Somajiguda, Ashok Nagar, Musheerabad, Ramnagar, and Gandhinagar can also utilize our quick-response collection vehicles. We ensure that all corporate electronics are recycled with full verification, preventing toxic heavy metals from contaminating urban ecosystems while ensuring old IT investments are handled with complete environmental accountability.'
-      },
-      {
-        question: ' What eco-friendly disposal routes does S P Recycling provide for businesses and residents in Central, Southern, and Eastern Hyderabad neighborhoods?',
-        answer: ' SP Recycling’ certified e-waste recovery operations extend deeply into the traditional commercial districts, core residential clusters, and expanding southern corridors of the city. For corporate outfits, healthcare centers, and trading firms operating out of busy business areas like Abids, Koti, Nampally, Sultan Bazar, Kachiguda, Barkatpura, Narayanaguda, and Himayat Nagar, we offer secure data sanitization alongside verified hardware disposal.\n\n Dilsukhnagar, L B Nagar, Kothapet, Saroornagar, and Karmanghat\n Vanasthalipuram, Hayathnagar, Bn reddy nagar, and Hasthinapuram\n Nagole, Moosarambagh, Saidabad, Champapet, and Malakpet\n Santosh nagar, Balapur, Jillelaguda, Meerpet, and Nadergul\nNagole, Moosarambagh, Saidabad, Champapet, and Malakpet\nSantosh nagar, Balapur, Jillelaguda, Meerpet, and Nadergul\nSantosh nagar, Balapur, Jillelaguda, Meerpet, and Nadergul\n\nFurthermore, our regular collection drives actively cover high-density markets and heritage sectors around Charminar, Ghansi Bazar, Begum Bazar, Osmangunj, Chaderghat, and Chikkadpally, stretching out seamlessly to Mettuguda, Amberpet, Red Hills, Mallepally, Masab Tank, and Rtc x Roads. From safely discarding household appliances in Vijayanagar Colony, Humain nagar, and Ziaguda to handling commercial hardware updates in Attapur, Rajendra Nagar, Bandlaguda, and Shamshabad, S P Recycling provides every neighborhood with a reliable, certified pathway to meet environmental safety norms effortlessly.'
-      },
-      {
         question: 'Is SP Recycling an authorized e-waste recycler in Hyderabad?',
         answer:
-          'Yes. We hold e-waste authorization from the Central Pollution Control Board and the Telangana State Pollution Control Board. We can share copies before you book, and you can verify authorized recyclers on the CPCB website.',
+          'Yes. We hold e-waste authorization from the Central Pollution Control Board and the Telangana State Pollution Control Board. We share copies before you book, and you can verify authorized recyclers on the CPCB website.',
       },
       {
-        question: 'What is a Form 6 manifest and will I get one?',
-        answer: 'Form 6 is the manifest that travels with e-waste during transport. It records what is being moved, from whom, and to which authorized facility. Yes, we issue one with every pickup, and it forms part of the paper trail you keep for audits.'
-      },
-      {
-        question: 'Do you offer on-site hard drive shredding in Hyderabad?',
+        question: 'What documents do I receive after a pickup?',
         answer:
-          'Yes. We bring shredding and degaussing equipment to your premises so drives never leave the building intact. Your team can witness the process, and you receive a certificate of destruction listing each serial number.',
+          'A Form 6 manifest, a weighment slip, a certificate of destruction for storage media, and a recycling certificate.',
       },
       {
-        question: 'How fast can you pick up IT scrap in Hyderabad?',
-        answer: 'Urgent requests within GHMC can often be collected the same day. Standard pickups are scheduled within 24–48 hours. Large decommissioning projects are planned with a site visit and a fixed date.'
-      },
-      {
-        question: 'Do you pay for IT scrap, or do I pay for disposal?',
+        question: 'How fast can you pick up e-waste in Hyderabad?',
         answer:
-          'It depends on the equipment. Working laptops, servers and networking gear usually carry value. Old CRT monitors, damaged items and some peripherals may have none. We tell you which is which in the quote, before pickup.',
+          'Urgent small lots within GHMC can often be collected the same day. Standard pickups are scheduled within 24–48 hours of confirmation. Large decommissioning projects are planned after a site visit, for a fixed date.',
+      },
+      {
+        question: 'Do you pay for e-waste, or do I pay for disposal?',
+        answer:
+          'It depends on the equipment. Working laptops, servers and networking gear usually carry value. Old CRT monitors, damaged items and some peripherals may have none. The quote tells you which is which before pickup.',
+      },
+      {
+        question: 'Can you destroy hard drives at our office?',
+        answer:
+          'Yes. We bring shredding and degaussing equipment to your premises, so drives never leave the building intact. Your team can witness the process, and the certificate lists each serial number.',
+      },
+      {
+        question: 'Which areas of Hyderabad do you cover?',
+        answer:
+          'All areas under GHMC, including HITEC City, Madhapur, Gachibowli, Kondapur, Secunderabad, Kukatpally, Uppal and Begumpet. Industrial belts such as Patancheru, Jeedimetla, Cherlapally and Pashamylaram, and Genome Valley, are scheduled by volume and location.',
+      },
+      {
+        question: 'Do you collect from homes and small offices?',
+        answer:
+          'Yes. Households can sell old laptops, phones, appliances and metal scrap, and small offices get the same doorstep service. See our indicative scrap rates page for current prices.',
+        answerHtml:
+          "Yes. Households can sell old laptops, phones, appliances and metal scrap, and small offices get the same doorstep service. See our <a href='/sell-scrap/hyderabad'>indicative scrap rates in Hyderabad</a> for current prices.",
+      },
+      {
+        question: 'Is my company a bulk consumer under the E-Waste Rules?',
+        answer:
+          'Offices and institutions that use electronics in bulk are expected to send e-waste to an authorized recycler. Our blog explains how to check where your company stands.',
+        answerHtml:
+          "Offices and institutions that use electronics in bulk are expected to send e-waste to an authorized recycler. Read our <a href='/blog/the-ultimate-guide-to-recycling-old-electronics-in-hyderabad'>bulk consumer checklist</a> for how to check where your company stands.",
       },
       {
         question: 'Can you handle e-waste from pharma and lab facilities?',
@@ -198,9 +169,11 @@ export const cityData: Record<string, CityData> = {
           'Yes, including lab and analytical electronics and plant control equipment. If your site needs decontamination records or an EHS sign-off before material leaves, share the format and we will work to it.',
       },
       {
-        question: 'What documents do I receive after pickup?',
+        question: 'Do you offer EPR support for brands and importers?',
         answer:
-          'A Form 6 manifest, a weighment slip, a certificate of destruction for storage media, and a recycling certificate.',
+          'Yes. We support documentation, channelisation and reporting under the E-Waste (Management) Rules, 2022.',
+        answerHtml:
+          "Yes. We support documentation, channelisation and reporting under the E-Waste (Management) Rules, 2022. See our <a href='/services/EPR-Compliance-Solutions'>EPR compliance services</a>.",
       },
     ]
   },
@@ -1370,22 +1343,16 @@ export const cityData: Record<string, CityData> = {
     heroTitle: 'E-Waste Recycling and IT Scrap Pickup in Warangal',
     description:
       "Warangal's colleges, hospitals, government offices, IT centres and factories all retire computers and electronics, and each needs to show where they went. SP Recycling is a CPCB and TSPCB authorized e-waste recycler based in Telangana. We collect from Warangal, Hanamkonda and Kazipet, destroy the data, and give you the paperwork your auditor, management or department will ask for. Every pickup comes with a weighed receipt, a Form 6 transport manifest, and a certificate of destruction or recycling.",
+    descriptionHtml:
+      "Warangal's colleges, hospitals, government offices, IT centres and factories all retire computers and electronics, and each needs to show where they went. SP Recycling is a CPCB and TSPCB authorized e-waste recycler based in Telangana. We collect from Warangal, Hanamkonda and Kazipet, destroy the data, and give you the paperwork your auditor, management or department will ask for. Every pickup comes with a weighed receipt, a Form 6 transport manifest, and a certificate of destruction or recycling. Our Telangana team plans every Warangal route from our authorized facility at Bibinagar, so your load stays in the state. Looking for household scrap prices? See <a href='/sell-scrap/warangal'>indicative scrap rates in Warangal</a>.",
+    heroSubdescription:
+      'Send your asset list for a written quote within 24 hours. Call before noon for the next available Warangal route.',
+    bridgeParagraph:
+      'Send your asset list and get a written quote within 24 hours. Call before noon for the next available Warangal route — Form 6 paperwork and certificates included.',
     metaTitle: 'E-Waste Recycling in Warangal | TSPCB Authorized Pickup',
     metaDescription:
       'Authorized e-waste recycling in Warangal, Hanamkonda and Kazipet. Doorstep IT scrap pickup, data destruction certificate and Form 6 manifest. Get a quote.',
-    keywords: [
-      'e-waste recycling warangal',
-      'e-waste pickup warangal',
-      'IT scrap buyers warangal',
-      'sell old laptops warangal',
-      'computer scrap buyers hanamkonda',
-      'authorized e-waste recycler warangal',
-      'college e-waste disposal warangal',
-      'hospital e-waste warangal',
-      'hard drive destruction warangal',
-      'e-waste pickup kazipet',
-    ],
-    lastReviewed: '2026-10-06',
+    lastReviewed: '2026-12-01',
     heroImage: '/city/e-waste-recycling-facility-with-circuit-boards-and.jpg',
     population: '0.8M',
     wasteCollection: 0,
@@ -1449,47 +1416,44 @@ export const cityData: Record<string, CityData> = {
       {
         question: 'Where does my Warangal e-waste go after pickup?',
         answer:
-          'To our authorized facility at Thumkunta, Bibinagar, Telangana 500078 — within Telangana. Your e-waste does not leave the state. Your manifest and recycling certificate name the facility.',
+          'To our authorized facility at Thumkunta, Bibinagar, Telangana 500078, within Telangana. Your manifest and recycling certificate name the facility.',
       },
       {
         question: 'Can you destroy hard drives at our office or college in Warangal?',
         answer:
-          'Yes, for institutional and corporate sites we can arrange on-site shredding or degaussing so drives never leave the building intact. Your team can witness the process, and you receive a certificate listing every serial number. Off-site destruction under sealed escort is also available.',
+          'Yes. For institutional and corporate sites we can arrange on-site shredding or degaussing so drives never leave the building intact. Your team can witness it, and you receive a certificate listing every serial number. Off-site destruction under sealed escort is also available.',
       },
       {
-        question: 'How fast can you pick up e-waste in Warangal?',
+        question: 'How fast can you pick up e-waste in Warangal, and is there a minimum quantity?',
         answer:
-          'Standard pickups are scheduled within 24–48 hours after confirmation. Large clearances are planned with a site visit and a fixed date. Small lots may be batched with scheduled Warangal runs for route efficiency.',
+          'Standard pickups are scheduled within 24–48 hours of confirmation. Large clearances are planned with a site visit and a fixed date. Small lots are accepted and may be batched with scheduled Warangal runs; we say so when you book, and you still get a receipt and certificate.',
       },
       {
         question: 'Do you serve colleges, universities and hospitals?',
         answer:
-          'Yes. We plan bulk pickups around term breaks and exam schedules, list devices by serial number, destroy storage media first, and give you certificates for institutional records.',
+          'Yes. We plan bulk pickups around term breaks and exams, list devices by serial number, destroy storage media first, and give you certificates for institutional records.',
       },
       {
         question: 'Do you work with government departments?',
         answer:
-          'We supply serial-number lists, weighment slips, and destruction and recycling certificates that departments can use for audit and condemnation records. Share your department\'s format and we will work to it.',
+          "We supply serial-number lists, weighment slips, and destruction and recycling certificates that departments can use for audit and condemnation records. Share your department's format and we will work to it.",
       },
       {
         question: 'Do you pay for IT scrap, or do I pay for disposal?',
         answer:
-          'It depends on the equipment. Working laptops, servers and networking gear usually carry value. CRT monitors, damaged items and some peripherals may not. We tell you which is which in the quote, before pickup.',
-      },
-      {
-        question: 'Is there a minimum quantity for pickup in Warangal?',
-        answer:
-          'Small lots are accepted; they may be batched with scheduled Warangal runs from our Bibinagar facility. We will say so when you book, and you still get a receipt and certificate.',
+          'It depends on the equipment. Working laptops, servers and networking gear usually carry value. CRT monitors, damaged items and some peripherals may not. The quote tells you which is which before pickup.',
       },
       {
         question: 'Which areas do you cover?',
         answer:
-          'Warangal, Hanamkonda and Kazipet, including Madikonda, Subedari and Hunter Road. For Jangaon, Mahabubabad, Bhupalpally and Mulugu we schedule by volume — usually combined with a Warangal run. Call to confirm your pin code and minimum quantity.',
+          'Warangal, Hanamkonda and Kazipet, including Madikonda, Subedari and Hunter Road. For Jangaon, Mahabubabad, Bhupalpally and Mulugu we schedule by volume, usually combined with a Warangal run. Call to confirm your pin code and minimum quantity.',
       },
       {
         question: 'Can brands and manufacturers get EPR support?',
         answer:
-          'Yes. We support documentation, channelization and reporting under the E-Waste (Management) Rules, 2022. See our EPR compliance services page for details.',
+          'Yes. We support documentation, channelisation and reporting under the E-Waste (Management) Rules, 2022.',
+        answerHtml:
+          "Yes. We support documentation, channelisation and reporting under the E-Waste (Management) Rules, 2022. See our <a href='/services/EPR-Compliance-Solutions'>EPR compliance services</a>.",
       },
     ],
   },
@@ -1500,22 +1464,16 @@ export const cityData: Record<string, CityData> = {
     heroTitle: 'E-Waste Recycling and IT Scrap Pickup in Nizamabad',
     description:
       "Nizamabad's colleges, hospitals, banks, government offices and agri-processing units all retire computers and electronics, and each needs to show where they went. SP Recycling is a CPCB and TSPCB authorized e-waste recycler based in Telangana. We collect from Nizamabad, Armoor, Bodhan and nearby towns, destroy the data, and give you the paperwork your auditor, management or department will ask for. Every pickup comes with a weighed receipt, a Form 6 transport manifest, and a certificate of destruction or recycling.",
+    descriptionHtml:
+      "Nizamabad's colleges, hospitals, banks, government offices and agri-processing units all retire computers and electronics, and each needs to show where they went. SP Recycling is a CPCB and TSPCB authorized e-waste recycler based in Telangana. We collect from Nizamabad, Armoor, Bodhan and nearby towns, destroy the data, and give you the paperwork your auditor, management or department will ask for. Every pickup comes with a weighed receipt, a Form 6 transport manifest, and a certificate of destruction or recycling. Our Telangana team plans every Nizamabad run from our authorized facility at Bibinagar, so your load stays in the state. Looking for household scrap prices? See <a href='/sell-scrap/nizamabad'>indicative scrap rates in Nizamabad</a>.",
+    heroSubdescription:
+      'Send your asset list for a written quote within 24 hours. We will tell you the next available Nizamabad run.',
+    bridgeParagraph:
+      'Send your asset list and get a written quote within 24 hours. We will tell you the next available Nizamabad run — Form 6 paperwork and certificates included.',
     metaTitle: 'E-Waste Recycling in Nizamabad | TSPCB Authorized Pickup',
     metaDescription:
       'Authorized e-waste recycling in Nizamabad, Armoor and Bodhan. Doorstep IT scrap pickup, data destruction certificate and Form 6 manifest. Get a quote today.',
-    keywords: [
-      'e-waste recycling nizamabad',
-      'e-waste pickup nizamabad',
-      'computer scrap buyers nizamabad',
-      'sell old laptops nizamabad',
-      'authorized e-waste recycler nizamabad',
-      'college e-waste disposal nizamabad',
-      'hospital e-waste nizamabad',
-      'e-waste pickup armoor',
-      'e-waste pickup bodhan',
-      'e-waste pickup kamareddy',
-    ],
-    lastReviewed: '2026-10-06',
+    lastReviewed: '2026-12-01',
     heroImage: '/city/e-waste-recycling-facility-with-circuit-boards-and.jpg',
     population: '0.3M',
     wasteCollection: 0,
@@ -1579,47 +1537,42 @@ export const cityData: Record<string, CityData> = {
       {
         question: 'Where does my Nizamabad e-waste go after pickup?',
         answer:
-          'To our authorized facility at Thumkunta, Bibinagar, Telangana 500078 — within Telangana. Your e-waste does not leave the state. Your manifest and recycling certificate name the facility.',
+          'To our authorized facility at Thumkunta, Bibinagar, Telangana 500078, within Telangana. Your manifest and recycling certificate name the facility.',
       },
       {
         question: 'Can you destroy hard drives at our office or college in Nizamabad?',
         answer:
-          'Yes, for institutional and corporate sites we can arrange on-site shredding or degaussing so drives never leave the building intact. Your team can witness the process, and you receive a certificate listing every serial number. Off-site destruction under sealed escort is also available.',
+          'Yes. For institutional and corporate sites we can arrange on-site shredding or degaussing so drives never leave the building intact. Your team can witness it, and you receive a certificate listing every serial number. Off-site destruction under sealed escort is also available.',
       },
       {
-        question: 'How often do you come to Nizamabad?',
+        question: 'How often do you come to Nizamabad, and is there a minimum quantity?',
         answer:
-          'We run scheduled pickups for the Nizamabad corridor — often combined with Armoor, Bodhan and Kamareddy. Ask us for the next available run when you enquire. Large clearances are planned with a site visit and a fixed date.',
+          'We run scheduled pickups on the Nizamabad corridor, often combined with Armoor, Bodhan and Kamareddy. Ask for the next confirmed run date when you enquire. Standard clearances are usually collected within 48–72 hours of confirmation, and large clearances are planned with a site visit and a fixed date. Small lots are accepted and may join the next run; you still get a receipt and certificate.',
       },
       {
         question: 'Do you serve colleges, universities and hospitals?',
         answer:
-          'Yes. We plan bulk pickups around term breaks and exam schedules, list devices by serial number, destroy storage media first, and give you certificates for institutional records.',
+          'Yes. We plan bulk pickups around term breaks and exams, list devices by serial number, destroy storage media first, and give you certificates for institutional records.',
       },
       {
-        question: 'Do you work with government departments?',
+        question: 'Do you work with government departments and banks?',
         answer:
-          'We supply serial-number lists, weighment slips, and destruction and recycling certificates that departments can use for audit and condemnation records. Share your department\'s format and we will work to it.',
+          "Yes. Departments get serial-number lists, weighment slips, and destruction and recycling certificates for audit and condemnation records. Banks and cooperative banks can combine branch collections into one run, with storage media destroyed before disposal. Share your format and we will work to it.",
       },
       {
         question: 'Do you pay for IT scrap, or do I pay for disposal?',
         answer:
-          'It depends on the equipment. Working laptops, servers and networking gear usually carry value. CRT monitors, damaged items and some peripherals may not. We tell you which is which in the quote, before pickup.',
+          'It depends on the equipment. Working laptops, servers and networking gear usually carry value. CRT monitors, damaged items and some peripherals may not. The quote tells you which is which before pickup.',
       },
       {
-        question: 'Is there a minimum quantity for pickup in Nizamabad?',
+        question: 'Can you collect plant electronics from rice mills and agri-processing units?',
         answer:
-          'Small lots are accepted; they may be batched with scheduled Nizamabad runs from our Bibinagar facility. We will say so when you book, and you still get a receipt and certificate.',
+          'Yes. We document plant electronics such as sorters, weighing systems and control panels by category, and we weigh and price metal scrap that goes with the load separately. Share your EHS format and we will work to it.',
       },
       {
         question: 'Which areas do you cover?',
         answer:
-          'Nizamabad, Armoor, Bodhan and nearby towns including Dichpally and the college belt. For Kamareddy, Banswada and Nirmal we schedule by volume — usually combined with a Nizamabad run. Call to confirm your pin code and minimum quantity.',
-      },
-      {
-        question: 'Can brands and manufacturers get EPR support?',
-        answer:
-          'Yes. We support documentation, channelization and reporting under the E-Waste (Management) Rules, 2022. See our EPR compliance services page for details.',
+          'Nizamabad, Armoor, Bodhan and nearby towns, including Dichpally and the college belt. For Kamareddy, Banswada and Nirmal we schedule by volume, usually combined with a Nizamabad run. Call to confirm your pin code and minimum quantity.',
       },
     ],
   },
@@ -1734,6 +1687,15 @@ export function getLinkedCityServices(city: CityData): CityData['services'] {
 }
 
 export function getCityFaqs(city: CityData): CityData['faqs'] {
+  // Curated city FAQ sets only — avoid duplicate pickup/EPR questions from the shared append.
+  if (
+    city.slug === 'hyderabad' ||
+    city.slug === 'warangal' ||
+    city.slug === 'nizamabad'
+  ) {
+    return city.faqs
+  }
+
   return [
     ...city.faqs,
     {

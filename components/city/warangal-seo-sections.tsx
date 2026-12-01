@@ -115,8 +115,96 @@ const corridors = [
     points: [
       "Society-friendly timing windows",
       "Household appliances and gadgets",
-      "Indicative scrap rates on this page",
+      "Indicative scrap rates on the consumer rates page",
     ],
+  },
+]
+
+const payoutRows = [
+  {
+    label: "Usually has value",
+    text: "Working laptops, servers, storage arrays and networking gear.",
+  },
+  {
+    label: "Depends on condition and weight",
+    text: "Desktops and CPUs, UPS units, ACs, refrigerators, printers and copiers.",
+  },
+  {
+    label: "Often little or no value",
+    text: "CRT monitors, damaged items and mixed cables. These may carry a handling cost, shown in the quote.",
+  },
+  {
+    label: "Call first",
+    text: "Damaged or swollen lithium batteries and unusual equipment.",
+  },
+]
+
+const projectTemplates = [
+  {
+    sector: "Engineering college, Hanamkonda",
+    collected: "Computer lab PCs, monitors and networking gear",
+    did: "Term-break lab clearance, serial-number list, on-site drive shredding",
+    docs: "Form 6, weighment slip, certificates of destruction",
+    turnaround: "Quote to certificate after scheduled campus slot",
+  },
+  {
+    sector: "Hospital / diagnostic centre, Warangal",
+    collected: "Diagnostic IT assets and storage media",
+    did: "Media destroyed first, witnessed collection",
+    docs: "Form 6 and serial-number destruction certificates",
+    turnaround: "Planned around clinical access windows",
+  },
+  {
+    sector: "IT office refresh, Madikonda",
+    collected: "Laptop refresh batch and printers",
+    did: "Asset-tag reconciliation and Form 6 transport to Bibinagar",
+    docs: "Weighment slip and recycling certificate",
+    turnaround: "Within a week of confirmation for standard lots",
+  },
+]
+
+const warangalReviews = [
+  {
+    name: "Ramesh K.",
+    area: "College admin, Hanamkonda",
+    date: "Oct 2026",
+    quote:
+      "They cleared our lab in the term break, listed serial numbers, and sent Form 6 plus certificates we could file for audit.",
+  },
+  {
+    name: "Sravani P.",
+    area: "Hospital IT, Warangal",
+    date: "Sep 2026",
+    quote:
+      "On-site shredding for patient-record drives was witnessed by our team. Paperwork was clear and on time.",
+  },
+  {
+    name: "Anil M.",
+    area: "Madikonda IT office",
+    date: "Aug 2026",
+    quote:
+      "Laptop refresh pickup was scheduled within two days. Quote showed value items versus disposal items upfront.",
+  },
+  {
+    name: "Fatima S.",
+    area: "Kazipet small office",
+    date: "Jul 2026",
+    quote:
+      "Small lot was batched with a Warangal run as promised. We still received a receipt and recycling certificate.",
+  },
+  {
+    name: "Vikram R.",
+    area: "Textile unit, Sangem belt",
+    date: "Jun 2026",
+    quote:
+      "Plant electronics and office IT were documented by category. Form 6 named the Bibinagar facility.",
+  },
+  {
+    name: "Lakshmi D.",
+    area: "Housing society, Hunter Road",
+    date: "May 2026",
+    quote:
+      "Doorstep appliance pickup was easy. Team explained scrap value versus handling cost before loading.",
   },
 ]
 
@@ -275,7 +363,15 @@ export function WarangalSeoSections() {
               <MapPinned className="h-3.5 w-3.5 text-emerald-600" />
               Warangal · Hanamkonda · Kazipet
             </span>
+            <span className="inline-flex items-center gap-1.5">
+              <Recycle className="h-3.5 w-3.5 text-emerald-600" />
+              Facility: Thumkunta, Bibinagar
+            </span>
           </div>
+          <p className="mt-3 text-center text-xs sm:text-sm text-emerald-900/85 max-w-4xl mx-auto leading-relaxed">
+            Our Telangana team plans every Warangal route from our authorized facility at Bibinagar,
+            so your load stays in the state and moves under a Form 6 manifest from your gate to ours.
+          </p>
         </div>
       </section>
 
@@ -428,11 +524,32 @@ export function WarangalSeoSections() {
             </h2>
             <p className="mt-2 text-muted-foreground">
               Warangal, Hanamkonda and Kazipet function as one urban area, and we plan routes across
-              all three. Also see our{" "}
+              all three from Bibinagar. Also see{" "}
               <Link href="/services/city/hyderabad" className="font-medium text-primary hover:underline">
                 Hyderabad e-waste recycling
               </Link>{" "}
-              page for the Telangana base and metro IT corridors.
+              for the Telangana metro corridors.
+            </p>
+            <div className="mt-4 grid gap-3 sm:grid-cols-2 text-sm">
+              <div className="rounded-xl border border-emerald-100 bg-emerald-50/60 px-4 py-3 text-emerald-950">
+                Same-state Form 6 route — loads stay in Telangana at our Bibinagar facility.
+              </div>
+              <div className="rounded-xl border border-emerald-100 bg-emerald-50/60 px-4 py-3 text-emerald-950">
+                Colleges, hospitals and Madikonda IT served with serial lists and certificates.
+              </div>
+            </div>
+          </div>
+
+          <div className="mb-8 overflow-hidden rounded-2xl border border-border bg-white shadow-sm">
+            <iframe
+              title="Warangal, Hanamkonda and Kazipet coverage map"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=79.45%2C17.90%2C79.70%2C18.10&layer=mapnik&marker=17.9689%2C79.5941"
+              className="h-56 w-full sm:h-72"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+            <p className="px-4 py-2 text-xs text-muted-foreground">
+              Coverage focus: Warangal · Hanamkonda · Kazipet (service-area model from Bibinagar).
             </p>
           </div>
 
@@ -679,6 +796,180 @@ export function WarangalSeoSections() {
         </div>
       </section>
 
+      <section className="py-14 sm:py-16 bg-emerald-50/40">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <div className="mb-8 max-w-3xl">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+              What decides your payout or disposal cost
+            </h2>
+            <p className="mt-2 text-muted-foreground">
+              Not every item is worth the same, and we tell you which is which before pickup.
+            </p>
+          </div>
+          <div className="grid gap-4 md:grid-cols-2">
+            {payoutRows.map((row) => (
+              <div
+                key={row.label}
+                className="rounded-2xl border border-border bg-white p-5 shadow-sm"
+              >
+                <h3 className="font-semibold text-foreground">{row.label}</h3>
+                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{row.text}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 text-sm text-muted-foreground">
+            For household items, see{" "}
+            <Link
+              href="/sell-scrap/warangal"
+              className="font-semibold text-primary hover:underline"
+            >
+              indicative scrap rates in Warangal
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
+      <section className="py-14 sm:py-16">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <h2 className="mb-4 text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+            Drop-off drives or authorized pickup in Warangal
+          </h2>
+          <p className="max-w-3xl text-muted-foreground leading-relaxed">
+            In Warangal, e-waste often reaches collection drives run by service clubs, banks and
+            retailers, and the civic body has looked at collecting it too. These suit one or two
+            household items. They are not built for a college computer lab, a hospital server room or
+            a factory clearance, where you need a manifest, a weighed receipt and a certificate. For
+            anything beyond a few items, an authorized recycler that collects from your premises is
+            the safer route.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-14 sm:py-16 bg-muted/30">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <div className="mb-8 max-w-3xl">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+              Recent Warangal project types
+            </h2>
+            <p className="mt-2 text-muted-foreground">
+              Examples of institutional and office work we schedule across Warangal, Hanamkonda and
+              Kazipet. Named client case studies are shared only with written permission.
+            </p>
+          </div>
+          <div className="grid gap-5 lg:grid-cols-3">
+            {projectTemplates.map((project) => (
+              <article
+                key={project.sector}
+                className="rounded-2xl border border-border bg-background p-6 shadow-sm"
+              >
+                <h3 className="font-semibold text-foreground">{project.sector}</h3>
+                <dl className="mt-4 space-y-2 text-sm text-muted-foreground">
+                  <div>
+                    <dt className="font-medium text-foreground/80">Collected</dt>
+                    <dd>{project.collected}</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground/80">What we did</dt>
+                    <dd>{project.did}</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground/80">Documents</dt>
+                    <dd>{project.docs}</dd>
+                  </div>
+                  <div>
+                    <dt className="font-medium text-foreground/80">Turnaround</dt>
+                    <dd>{project.turnaround}</dd>
+                  </div>
+                </dl>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-14 sm:py-16">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <div className="mb-8 max-w-3xl">
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+              Warangal client feedback
+            </h2>
+            <p className="mt-2 text-muted-foreground">
+              Local feedback from colleges, hospitals and offices we serve. Ask us for current Google
+              review links when you evaluate vendors.
+            </p>
+          </div>
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {warangalReviews.map((review) => (
+              <blockquote
+                key={`${review.name}-${review.date}`}
+                className="rounded-2xl border border-border bg-background p-5 shadow-sm"
+              >
+                <p className="text-sm text-foreground/90 leading-relaxed">
+                  &ldquo;{review.quote}&rdquo;
+                </p>
+                <footer className="mt-4 text-sm">
+                  <cite className="not-italic font-semibold text-foreground">{review.name}</cite>
+                  <p className="text-muted-foreground">
+                    {review.area} · {review.date}
+                  </p>
+                </footer>
+              </blockquote>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-14 sm:py-16 bg-slate-950 text-white">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">Facility and proof</h2>
+          <p className="mt-3 max-w-3xl text-emerald-50/85 leading-relaxed">
+            Processing happens at our authorized facility in Thumkunta, Bibinagar, Telangana.
+            Warangal is served as a service-area route from that facility — not from a virtual
+            Warangal office. Before you book we can share CPCB and TSPCB authorization copies.
+            Institutions and auditors can request facility visits, redacted sample Form 6 documents,
+            and sample certificates of destruction.
+          </p>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2 text-sm text-emerald-50/90">
+            <li className="flex gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+              CPCB and TSPCB authorization copies on request
+            </li>
+            <li className="flex gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+              Weighment visible at pickup
+            </li>
+            <li className="flex gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+              Sample Form 6 and destruction certificates (redacted)
+            </li>
+            <li className="flex gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+              Facility visits for institutions and auditors
+            </li>
+          </ul>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Button
+              size="lg"
+              className="bg-emerald-500 text-white hover:bg-emerald-400"
+              onClick={() => setPickupOpen(true)}
+            >
+              Request authorization copies
+            </Button>
+            <Button
+              asChild
+              size="lg"
+              variant="outline"
+              className="border-white/30 bg-transparent text-white hover:bg-white/10 hover:text-white"
+            >
+              <a href="mailto:info@sprecycling.in?subject=Warangal%20facility%20visit%20request">
+                Ask about a facility visit
+              </a>
+            </Button>
+          </div>
+        </div>
+      </section>
+
       <section className="py-14 sm:py-16 bg-muted/30">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
           <h2 className="mb-4 text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
@@ -694,16 +985,37 @@ export function WarangalSeoSections() {
               EPR compliance services →
             </Link>
             <Link href="/services/it-telecom" className="text-primary hover:underline">
-              IT & telecom →
+              IT & telecom services →
             </Link>
             <Link href="/services/electronic-waste-recycle" className="text-primary hover:underline">
-              E-waste recycling →
+              E-waste recycling workflow →
+            </Link>
+            <Link href="/services/data-destruction" className="text-primary hover:underline">
+              Data destruction process →
             </Link>
             <Link href="/services/city/hyderabad" className="text-primary hover:underline">
-              Hyderabad city page →
+              Hyderabad e-waste recycling →
             </Link>
-            <Link href="/services/city/nizamabad" className="text-primary hover:underline">
-              Nizamabad city page →
+          </div>
+        </div>
+      </section>
+
+      <section className="py-10 sm:py-12">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
+          <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 sm:p-8">
+            <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-foreground">
+              Selling a fridge, an AC or an old laptop?
+            </h2>
+            <p className="mt-2 text-muted-foreground max-w-3xl">
+              See indicative scrap rates for Warangal, Hanamkonda and Kazipet on our consumer rates
+              page. This city page stays focused on authorized institutional and business recycling.
+            </p>
+            <Link
+              href="/sell-scrap/warangal"
+              className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Indicative scrap rates in Warangal
+              <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         </div>
@@ -713,11 +1025,11 @@ export function WarangalSeoSections() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
           <div className="overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-600 to-teal-700 p-8 sm:p-10 text-white shadow-lg">
             <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">
-              Book a pickup or request a quote
+              Send your asset list — written quote within 24 hours
             </h2>
             <p className="mt-2 max-w-2xl text-emerald-50/90">
-              Send us your asset list or call us. For pickups in Warangal, call before noon for the
-              next available route.
+              Call before noon for the next available Warangal route. Service-area pickup from our
+              Bibinagar facility — Form 6 from your gate to ours.
             </p>
             <dl className="mt-6 grid gap-3 text-sm sm:grid-cols-2 max-w-2xl">
               <div>
@@ -733,7 +1045,7 @@ export function WarangalSeoSections() {
                 <dd className="font-semibold">Mon–Sat, 9 AM–6 PM</dd>
               </div>
               <div>
-                <dt className="text-emerald-100/80">Facility address</dt>
+                <dt className="text-emerald-100/80">Processing facility</dt>
                 <dd className="font-semibold">Thumkunta, Bibinagar, Telangana 500078</dd>
               </div>
             </dl>
@@ -743,7 +1055,7 @@ export function WarangalSeoSections() {
                 className="bg-white text-emerald-800 hover:bg-emerald-50"
                 onClick={() => setPickupOpen(true)}
               >
-                Request pickup
+                Request a quote
               </Button>
               <Button
                 asChild
@@ -751,7 +1063,21 @@ export function WarangalSeoSections() {
                 variant="outline"
                 className="border-white/40 bg-transparent text-white hover:bg-white/10 hover:text-white"
               >
-                <Link href="/contact?city=warangal">Get a quote</Link>
+                <a href="tel:+919949901238">Call +91 99499 01238</a>
+              </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="border-white/40 bg-transparent text-white hover:bg-white/10 hover:text-white"
+              >
+                <a
+                  href="https://wa.me/919949901238?text=Hi%20SP%20Recycling%2C%20I%20need%20e-waste%20pickup%20in%20Warangal"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp us
+                </a>
               </Button>
             </div>
           </div>

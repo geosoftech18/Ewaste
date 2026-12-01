@@ -74,11 +74,18 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 
   const pageUrl = absoluteUrl(`/services/city/${city.slug}`);
   const imageUrl = absoluteUrl(city.heroImage);
+  // SEO plans: omit meta keywords for rebuilt city pages (Google ignores them).
+  const keywords =
+    city.slug === 'hyderabad' ||
+    city.slug === 'warangal' ||
+    city.slug === 'nizamabad'
+      ? undefined
+      : city.keywords ?? getCitySeoKeywords(city.name);
 
   return {
     title: seoTitle,
     description: metaDescription,
-    keywords: city.keywords ?? getCitySeoKeywords(city.name),
+    ...(keywords ? { keywords } : {}),
     ...canonicalMetadata(`/services/city/${city.slug}`),
     robots: {
       index: true,
@@ -152,16 +159,43 @@ function CityJsonLd({ city, faqs }: { city: CityData; faqs: CityData['faqs'] }) 
         url: pageUrl,
         image: imageUrl,
         serviceType: 'E-Waste Recycling',
-        areaServed: {
-          '@type': 'City',
-          name: city.name,
-        },
+        areaServed:
+          city.slug === 'warangal'
+            ? [
+                { '@type': 'City', name: 'Warangal' },
+                { '@type': 'City', name: 'Hanamkonda' },
+                { '@type': 'City', name: 'Kazipet' },
+              ]
+            : city.slug === 'nizamabad'
+              ? [
+                  { '@type': 'City', name: 'Nizamabad' },
+                  { '@type': 'City', name: 'Armoor' },
+                  { '@type': 'City', name: 'Bodhan' },
+                ]
+              : {
+                  '@type': 'City',
+                  name: city.name,
+                },
         provider: {
           '@type': 'Organization',
           name: 'SP Recycling',
           url: SITE_URL,
           telephone: '+919949901238',
           email: 'siliconplanetrecycling@gmail.com',
+          ...(city.slug === 'hyderabad' ||
+          city.slug === 'warangal' ||
+          city.slug === 'nizamabad'
+            ? {
+                address: {
+                  '@type': 'PostalAddress',
+                  streetAddress: 'Thumkunta',
+                  addressLocality: 'Bibinagar',
+                  addressRegion: 'Telangana',
+                  postalCode: '500078',
+                  addressCountry: 'IN',
+                },
+              }
+            : {}),
         },
       },
       {
@@ -195,6 +229,11 @@ export default function CityPage({ params }: { params: { slug: string } }) {
     notFound();
   }
 
+  const isHyderabad = city.slug === "hyderabad";
+  const isWarangal = city.slug === "warangal";
+  const isNizamabad = city.slug === "nizamabad";
+  // Rebuilt SEO city pages: hide shared template bottom that clashes with local content.
+  const isSeoRebuiltCity = isHyderabad || isWarangal || isNizamabad;
   const bridgeParagraphHtml = getCityBridgeParagraphHtml(city);
   const cityFaqs = getCityFaqs(city);
   const servicesBlurbHtml = getCityServicesBlurbHtml(city);
@@ -212,29 +251,40 @@ export default function CityPage({ params }: { params: { slug: string } }) {
         heroSubdescription={city.heroSubdescription}
         heroImage={city.heroImage}
         stats={city.stats}
+        trustBadge={isSeoRebuiltCity ? "CPCB & TSPCB Authorized" : undefined}
+        showStats={!isSeoRebuiltCity}
+        primaryCtaLabel={isSeoRebuiltCity ? "Get a quote" : undefined}
+        secondaryCtaHref={isSeoRebuiltCity ? "tel:+919949901238" : undefined}
+        secondaryCtaLabel={isSeoRebuiltCity ? "Call +91 99499 01238" : undefined}
       />
-     
-      <SellProductsCarousel
-          title="Turn Large Appliances into Cash"
-          subtitle={`Sell old ACs, fridges, washing machines and more in ${city.name} at fixed scrap rates.`}
-          products={largeAppliances}
-          cityName={city.name}
-        />
-        <SellProductsCarousel
-          title="Cash for Small Home Appliances"
-          subtitle={`Book a pickup for mixers, geysers, fans, chimneys and other household gadgets in ${city.name}.`}
-          products={smallAppliances}
-          cityName={city.name}
-        />
-        <SellProductsCarousel
-          title="Sell Old Electronics & Gadgets"
-          subtitle={`Get instant quotes for laptops, mobiles, tablets, CPUs, printers and more in ${city.name}.`}
-          products={electronicsGadgets}
-          cityName={city.name}
-        />
-      <ScrapTypesSection cityName={city.name} />
-      {city.slug === "hyderabad" ? <HyderabadLocationsServed /> : null}
-      {city.slug === "hyderabad" ? <HyderabadSeoSections /> : null}
+
+      {/* Consumer scrap-rate cards moved off rebuilt SEO city pages */}
+      {!isSeoRebuiltCity ? (
+        <>
+          <SellProductsCarousel
+            title="Turn Large Appliances into Cash"
+            subtitle={`Sell old ACs, fridges, washing machines and more in ${city.name} at fixed scrap rates.`}
+            products={largeAppliances}
+            cityName={city.name}
+          />
+          <SellProductsCarousel
+            title="Cash for Small Home Appliances"
+            subtitle={`Book a pickup for mixers, geysers, fans, chimneys and other household gadgets in ${city.name}.`}
+            products={smallAppliances}
+            cityName={city.name}
+          />
+          <SellProductsCarousel
+            title="Sell Old Electronics & Gadgets"
+            subtitle={`Get instant quotes for laptops, mobiles, tablets, CPUs, printers and more in ${city.name}.`}
+            products={electronicsGadgets}
+            cityName={city.name}
+          />
+          <ScrapTypesSection cityName={city.name} />
+        </>
+      ) : null}
+
+      {isHyderabad ? <HyderabadLocationsServed /> : null}
+      {isHyderabad ? <HyderabadSeoSections /> : null}
       {city.slug === "bangalore" ? <BangaloreSeoSections /> : null}
       {city.slug === "mumbai" ? <MumbaiSeoSections /> : null}
       {city.slug === "pune" ? <PuneSeoSections /> : null}
@@ -243,8 +293,8 @@ export default function CityPage({ params }: { params: { slug: string } }) {
       {city.slug === "kolkata" ? <KolkataSeoSections /> : null}
       {city.slug === "coimbatore" ? <CoimbatoreSeoSections /> : null}
       {city.slug === "visakhapatnam" ? <VisakhapatnamSeoSections /> : null}
-      {city.slug === "warangal" ? <WarangalSeoSections /> : null}
-      {city.slug === "nizamabad" ? <NizamabadSeoSections /> : null}
+      {isWarangal ? <WarangalSeoSections /> : null}
+      {isNizamabad ? <NizamabadSeoSections /> : null}
       <section className="px-4 sm:px-6 lg:px-8 pb-4 mt-2">
         <p
           className="mx-auto max-w-3xl text-center text-sm sm:text-base text-muted-foreground leading-relaxed [&_a]:font-medium [&_a]:text-primary [&_a]:underline [&_a]:underline-offset-4 [&_a:hover]:text-primary/85"
@@ -252,27 +302,34 @@ export default function CityPage({ params }: { params: { slug: string } }) {
         />
       </section>
       <ComparisonGuidesTeaser />
-      <Services
-        cityName={city.name}
-        services={linkedServices}
-        servicesBlurb={city.servicesBlurb}
-        servicesBlurbHtml={servicesBlurbHtml}
-      />
-      <EnvironmentalImpact />
-      {city.slug === "hyderabad" ? <HyderabadWhyChooseUs /> : <WhyChooseUs />}
-      <WorkingProcess />
-      <TestimonialsSection />
-      <ImpactCalculator cityName={city.name} />
-      <Certifications />
+      {!isSeoRebuiltCity ? (
+        <Services
+          cityName={city.name}
+          services={linkedServices}
+          servicesBlurb={city.servicesBlurb}
+          servicesBlurbHtml={servicesBlurbHtml}
+        />
+      ) : null}
+      {!isSeoRebuiltCity ? <EnvironmentalImpact /> : null}
+      {isHyderabad ? (
+        <HyderabadWhyChooseUs />
+      ) : !isWarangal && !isNizamabad ? (
+        <WhyChooseUs />
+      ) : null}
+      {!isSeoRebuiltCity ? <WorkingProcess /> : null}
+      {!isSeoRebuiltCity ? <TestimonialsSection /> : null}
+      {!isSeoRebuiltCity ? <ImpactCalculator cityName={city.name} /> : null}
+      {!isSeoRebuiltCity ? <Certifications /> : null}
       <FAQ faqs={cityFaqs} />
-      <AuthorityResources compact />
+      {/* Rebuilt SEO sections already include official resources — avoid duplicate block */}
+      {!isWarangal && !isNizamabad ? <AuthorityResources compact /> : null}
       {city.lastReviewed ? (
         <div className="px-4 sm:px-6 lg:px-8 pb-6">
           <ContentFreshness lastReviewed={city.lastReviewed} className="mx-auto max-w-3xl" />
         </div>
       ) : null}
       <RequestPickup cityName={city.name} />
-      <ServiceCities />
+      {!isSeoRebuiltCity ? <ServiceCities /> : null}
       <CTA />
     </main>
   )

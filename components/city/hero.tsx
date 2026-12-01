@@ -19,6 +19,13 @@ interface HeroProps {
     totalWeight: string;
     satisfactionRate: string;
   };
+  /** Override the trust chip above the H1 (default keeps existing city badge) */
+  trustBadge?: string;
+  /** Hide the stats strip when unverified numbers would hurt SEO trust */
+  showStats?: boolean;
+  primaryCtaLabel?: string;
+  secondaryCtaHref?: string;
+  secondaryCtaLabel?: string;
 }
 
 export function Hero({ 
@@ -32,7 +39,12 @@ export function Hero({
     totalPickups: "2,500+",
     totalWeight: "450+ tons", 
     satisfactionRate: "98%"
-  }
+  },
+  trustBadge = "CPCB Authorized Recycler",
+  showStats = true,
+  primaryCtaLabel = "Request Pickup Now",
+  secondaryCtaHref,
+  secondaryCtaLabel = "Learn More",
 }: HeroProps) {
   const router = useRouter();
   const [pickupModalOpen, setPickupModalOpen] = useState(false);
@@ -54,7 +66,7 @@ export function Hero({
           <div className="animate-slide-in-left">
             <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 mb-6">
               <Leaf className="h-4 w-4 text-primary" />
-              <span className="text-sm font-medium text-primary">LEED Platinum Certified</span>
+              <span className="text-sm font-medium text-primary">{trustBadge}</span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-5xl font-bold tracking-tight text-foreground mb-6">
@@ -89,34 +101,62 @@ export function Hero({
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground group" onClick={() => setPickupModalOpen(true)}>
            
-                Request Pickup Now
+                {primaryCtaLabel}
                 <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </Button>
               <Button
                 size="lg"
                 variant="outline"
                 className="border-primary !text-primary hover:bg-primary/5 bg-transparent"
-                onClick={() => router.push(`/services`)}
+                onClick={() => {
+                  if (secondaryCtaHref?.startsWith("tel:")) {
+                    window.location.href = secondaryCtaHref
+                    return
+                  }
+                  if (secondaryCtaHref) {
+                    router.push(secondaryCtaHref)
+                    return
+                  }
+                  router.push(`/services`)
+                }}
               >
-                Learn More
+                {secondaryCtaLabel}
               </Button>
             </div>
 
             {/* Stats */}
-            <div className="grid grid-cols-3 gap-4 mt-12 pt-8 border-t border-border">
-              <div>
-                <div className="text-2xl sm:text-3xl font-bold text-primary">{stats.totalPickups}</div>
-                <p className="text-sm text-muted-foreground">Total Pickups</p>
+            {showStats ? (
+              <div className="grid grid-cols-3 gap-4 mt-12 pt-8 border-t border-border">
+                <div>
+                  <div className="text-2xl sm:text-3xl font-bold text-primary">{stats.totalPickups}</div>
+                  <p className="text-sm text-muted-foreground">Total Pickups</p>
+                </div>
+                <div>
+                  <div className="text-2xl sm:text-3xl font-bold text-primary">{stats.totalWeight}</div>
+                  <p className="text-sm text-muted-foreground">Recycled</p>
+                </div>
+                <div>
+                  <div className="text-2xl sm:text-3xl font-bold text-primary">{stats.satisfactionRate}</div>
+                  <p className="text-sm text-muted-foreground">Satisfaction</p>
+                </div>
               </div>
-              <div>
-                <div className="text-2xl sm:text-3xl font-bold text-primary">{stats.totalWeight}</div>
-                <p className="text-sm text-muted-foreground">Recycled</p>
+            ) : (
+              <div className="mt-10 flex flex-wrap gap-x-5 gap-y-2 border-t border-border pt-6 text-sm font-medium text-emerald-800">
+                <span>Form 6 on every pickup</span>
+                <span>On-site data destruction</span>
+                <span>Facility: Thumkunta, Bibinagar</span>
+                <a
+                  href={`https://wa.me/919949901238?text=${encodeURIComponent(
+                    `Hi SP Recycling, I need e-waste pickup in ${cityName}`
+                  )}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary hover:underline"
+                >
+                  WhatsApp your asset list
+                </a>
               </div>
-              <div>
-                <div className="text-2xl sm:text-3xl font-bold text-primary">{stats.satisfactionRate}</div>
-                <p className="text-sm text-muted-foreground">Satisfaction</p>
-              </div>
-            </div>
+            )}
           </div>
 
           {/* Right Visual */}
