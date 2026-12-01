@@ -5,8 +5,12 @@ import { BreadcrumbJsonLd, canonicalMetadata } from "@/components/seo/breadcrumb
 import { BlogPostsGrid } from "@/components/blog/blog-posts-grid"
 import { getPublishedBlogCards } from "@/lib/blog-queries"
 
-/** Cache the blog index for 2 minutes — avoids a cold client fetch on every visit */
-export const revalidate = 120
+/**
+ * Force runtime rendering so Coolify/Railpack builds do not hang on MongoDB
+ * during static page generation (was timing out /blog after 3×60s).
+ * List query is lean (no base64) so runtime stays fast.
+ */
+export const dynamic = "force-dynamic"
 
 export const metadata: Metadata = {
   title: "Blog | SP Recycling",

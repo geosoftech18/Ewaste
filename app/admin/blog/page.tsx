@@ -84,14 +84,12 @@ export default function BlogAdminPage() {
     const loadBlogs = async () => {
       try {
         const params = new URLSearchParams()
-        if (filterStatus !== 'all') {
-          params.append('status', filterStatus)
-        }
+        // 'all' so drafts + published show; lite thumbs via image API (no base64)
+        params.append('status', filterStatus === 'all' ? 'all' : filterStatus)
+        params.append('includeMeta', '1')
         if (searchQuery) {
           params.append('search', searchQuery)
         }
-        // Admin needs thumbnails even when stored as data URLs
-        params.append('includeImages', '1')
 
         const response = await fetch(`/api/blog?${params.toString()}`)
         const result = await response.json()
@@ -141,13 +139,13 @@ export default function BlogAdminPage() {
 
       const newStatus = blog.status === 'published' ? 'draft' : 'published'
       
+      // Status-only update — never resend list thumbnail URLs (would wipe base64 in DB)
       const response = await fetch(`/api/blog/${id}`, {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({
-          ...blog,
           status: newStatus,
         }),
       })

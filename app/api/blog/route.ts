@@ -2,70 +2,38 @@ import { NextRequest, NextResponse } from 'next/server'
 import dbConnect from '@/lib/mongodb'
 import { getMongoConnectionHint } from '@/lib/mongodb-errors'
 import Blog from '@/lib/models/blog'
-import { toListFeaturedImage } from '@/lib/blog-queries'
+import { getBlogListCards } from '@/lib/blog-queries'
 
 export async function GET(request: NextRequest) {
   try {
-    await dbConnect()
-
     const { searchParams } = new URL(request.url)
     const status = searchParams.get('status') || 'published'
     const search = searchParams.get('search')
-    // Admin list needs thumbnails (may be base64). Public callers stay lite.
-    const includeImages = searchParams.get('includeImages') === '1'
+    // includeImages=1 kept for backward compat but always returns lite image URLs
+    // (never embeds base64) so admin/public lists stay fast.
+    const includeMeta =
+      searchParams.get('includeImages') === '1' ||
+      searchParams.get('includeMeta') === '1'
     const limitParam = Number(searchParams.get('limit') || '0')
     const limit =
       Number.isFinite(limitParam) && limitParam > 0
         ? Math.min(Math.floor(limitParam), 50)
         : 0
 
-    const query: Record<string, unknown> = {}
-
-    if (status && status !== 'all') {
-      query.status = status
-    }
-
-    if (search) {
-      query.$or = [
-        { title: { $regex: search, $options: 'i' } },
-        { excerpt: { $regex: search, $options: 'i' } },
-        { tags: { $regex: search, $options: 'i' } },
-      ]
-    }
-
-    // Lean list only — never pull HTML content into the listing payload.
-    const blogs = await Blog.find(query)
-      .select(
-        includeImages
-          ? 'title excerpt metaTitle metaDescription tags status featuredImage slug createdAt updatedAt'
-          : 'title excerpt tags status featuredImage slug createdAt'
-      )
-      .lean()
-
-    blogs.sort(
-      (a, b) =>
-        new Date(b.createdAt as Date).getTime() - new Date(a.createdAt as Date).getTime()
-    )
-
-    const sliced = limit > 0 ? blogs.slice(0, limit) : blogs
-
-    const data = includeImages
-      ? sliced
-      : sliced.map((blog) => ({
-          ...blog,
-          featuredImage: toListFeaturedImage(
-            String(blog._id),
-            blog.featuredImage as string | null
-          ),
-        }))
+    const data = await getBlogListCards({
+      status,
+      search,
+      includeMeta,
+      limit: limit > 0 ? limit : undefined,
+    })
 
     const response = NextResponse.json({
       success: true,
       data,
     })
 
-    // Short CDN/browser cache for the public published list (no search)
-    if (status === 'published' && !search && !includeImages) {
+    // Short CDN/browser cache for the public published list only
+    if (status === 'published' && !search && !includeMeta) {
       response.headers.set(
         'Cache-Control',
         'public, s-maxage=120, stale-while-revalidate=600'

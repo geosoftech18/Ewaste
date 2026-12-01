@@ -63,14 +63,24 @@ export async function PUT(
       )
     }
 
+    // Partial updates allowed (e.g. status toggle from admin list)
     const updatePayload: Record<string, unknown> = {
-      title,
-      content,
-      excerpt,
-      tags: tags || [],
-      featuredImage,
-      status: status || 'draft',
       updatedAt: new Date(),
+    }
+    if (title !== undefined) updatePayload.title = title
+    if (content !== undefined) updatePayload.content = content
+    if (excerpt !== undefined) updatePayload.excerpt = excerpt
+    if (tags !== undefined) updatePayload.tags = tags || []
+    if (status !== undefined) updatePayload.status = status || 'draft'
+    // Ignore list proxy URLs so we never overwrite stored base64 with /api/blog/.../image
+    if (
+      featuredImage !== undefined &&
+      !(
+        typeof featuredImage === 'string' &&
+        /^\/api\/blog\/[^/]+\/image/.test(featuredImage)
+      )
+    ) {
+      updatePayload.featuredImage = featuredImage
     }
     if (metaTitle !== undefined) {
       updatePayload.metaTitle = typeof metaTitle === 'string' ? metaTitle.trim() || null : null
